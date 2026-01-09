@@ -1,0 +1,71 @@
+<!Doctype html><html>
+	<head>
+		<link rel="stylesheet" href="style.css">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta charset="Utf-8">
+    <link rel="icon" type="image/x-icon" href="./images/circlemania.png">
+	<title>Krugomanija</title>
+	</head>
+	<body>  
+	 <section id="start" class="screen">
+    <div class="panel">
+      <h1>Krugomanija</h1>
+      <p>Požderi manje, bježi od većih. Spreman?</p>
+     <button id="btnStart" class="start"> Započni </button><br>
+            <button id="open" class="start">Pravilnik</button>
+            <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="title" aria-hidden="true">
+    <div class="modal">
+      <button class="close" id="close" aria-label="Zatvori">×</button>
+      <h2 id="title">Efekti po boji</h2>
+      <ul class="list">
+        <li><span class="dot red"></span><p>Crveni povećava brzinu.</p></li>
+        <li><span class="dot blue"></span><p>Plavi ubrzava ostale.</p></li>
+        <li><span class="dot green"></span><p>Zeleni daje bonus.</p></li>
+        <li><span class="dot yellow"></span><p>Žuti te smanjuje.</p></li>
+      </ul>
+    </div>
+ 
+
+  </div>
+    <br>
+      <select name="difficulty" class="start" id="difficulty">
+        <option value="easy"> Lagano</option>
+        <option value="medium">Srednje</option>
+        <option value="hard">Teško</option>
+      </select><br>
+     <button id="soundBtn1" class="start"><img src="./images/sound-max.svg" height="24px" width="24px"/>
+</button> </div>
+
+  </section>
+
+    <div id="hud" class="hidden">
+    <div class="item">Score: <span id="score">0</span></div>
+    <div class="item">Nivo: <span id="level">0</span></div>
+    <div class="item">Brzina: <span id="speed">0</span></div>
+  </div>
+
+   <canvas id="canvas" class="hidden"></canvas>
+  <div id="flash" class="flash"></div>
+
+    <section id="over" class="screen hidden">
+    <div class="panel">
+      <h1 id="defeat">Poraz</h1>
+      <p>Osvojeni bodovi: <strong id="finalScore">0</strong></p>
+      <p>Požderi manje, bježi od većih. Spreman?</p>
+   
+      <button id="btnRestart" class="start">Nova igra</button><br>
+        <select name="difficulty" id="difficulty2" class="start">
+        <option value="easy">Lagano</option>
+        <option value="medium">Srednje</option>
+        <option value="hard">Teško</option>
+      </select><br><button id="soundBtn2" class="start">
+  <img src="./images/sound-max.svg" height="24px" width="24px"/>
+</button>
+    </div>  <script>
+
+  </script>
+
+  </section>
+	<script src="./index.js"></script>
+	</body>
+</html>

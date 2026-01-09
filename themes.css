@@ -1,0 +1,9 @@
+  :root {
+      --bg: #0f1220;
+        --overlay: rgba(0,0,0,0.5);
+      --text: #e6e7ee;
+      --accent: #6cf;
+      --danger: #f66;
+      --success: #6f6;
+      --warn: #fc6;
+    }
